@@ -12,6 +12,7 @@ Agents emit **semantic intent**; compositors render it to whichever surface the 
 2. Read [`ARCHITECTURE.md`](ARCHITECTURE.md) for the layer/crate boundaries.
 3. Scan the relevant RFC in [`docs/rfcs/`](docs/rfcs/) before touching the IR or compositor contract.
 4. Run `make smoke` — the repo must be green before you start.
+5. Scan `docs/conversations/` (when the bridge lands) for prior-session context.
 
 ## Common commands
 
